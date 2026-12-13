@@ -1,0 +1,1531 @@
+{
+  "source": "Penetrator beeper routine $A385 and phrase tables $ECD0/$ED1D/$EDCE",
+  "note": "Estimated pitches; the remake uses a new rhythm, harmony and synthesis.",
+  "stage_motif": [
+    64,
+    71,
+    64,
+    71,
+    71,
+    64,
+    71,
+    64,
+    71,
+    71,
+    59,
+    64,
+    68,
+    71,
+    71,
+    71,
+    71,
+    68,
+    68,
+    68,
+    68,
+    64,
+    68,
+    64,
+    59
+  ],
+  "rise_motif": [
+    62,
+    62,
+    63,
+    64,
+    66,
+    66,
+    67,
+    68,
+    69,
+    70,
+    71,
+    72,
+    73,
+    74
+  ],
+  "phrases": {
+    "phrase_ecd0": [
+      {
+        "high_delay": 33,
+        "low_delay": 33,
+        "silent": false,
+        "sweep": 0,
+        "repeats": 58,
+        "estimated_hz": 340.998,
+        "midi": 65
+      },
+      {
+        "high_delay": 42,
+        "low_delay": 43,
+        "silent": false,
+        "sweep": 0,
+        "repeats": 44,
+        "estimated_hz": 265.353,
+        "midi": 60
+      },
+      {
+        "high_delay": 42,
+        "low_delay": 43,
+        "silent": true,
+        "sweep": 0,
+        "repeats": 2,
+        "estimated_hz": 265.353,
+        "midi": 60
+      },
+      {
+        "high_delay": 45,
+        "low_delay": 45,
+        "silent": false,
+        "sweep": 0,
+        "repeats": 20,
+        "estimated_hz": 250.716,
+        "midi": 59
+      },
+      {
+        "high_delay": 45,
+        "low_delay": 45,
+        "silent": true,
+        "sweep": 0,
+        "repeats": 2,
+        "estimated_hz": 250.716,
+        "midi": 59
+      },
+      {
+        "high_delay": 50,
+        "low_delay": 51,
+        "silent": false,
+        "sweep": 0,
+        "repeats": 16,
+        "estimated_hz": 223.585,
+        "midi": 57
+      },
+      {
+        "high_delay": 50,
+        "low_delay": 51,
+        "silent": true,
+        "sweep": 0,
+        "repeats": 2,
+        "estimated_hz": 223.585,
+        "midi": 57
+      },
+      {
+        "high_delay": 54,
+        "low_delay": 54,
+        "silent": false,
+        "sweep": 0,
+        "repeats": 18,
+        "estimated_hz": 209.18,
+        "midi": 56
+      },
+      {
+        "high_delay": 45,
+        "low_delay": 45,
+        "silent": false,
+        "sweep": 0,
+        "repeats": 22,
+        "estimated_hz": 250.716,
+        "midi": 59
+      },
+      {
+        "high_delay": 17,
+        "low_delay": 84,
+        "silent": false,
+        "sweep": 2,
+        "repeats": 16,
+        "estimated_hz": 223.585,
+        "midi": 57
+      },
+      {
+        "high_delay": 49,
+        "low_delay": 52,
+        "silent": false,
+        "sweep": -2,
+        "repeats": 16,
+        "estimated_hz": 223.585,
+        "midi": 57
+      },
+      {
+        "high_delay": 17,
+        "low_delay": 84,
+        "silent": false,
+        "sweep": 2,
+        "repeats": 16,
+        "estimated_hz": 223.585,
+        "midi": 57
+      },
+      {
+        "high_delay": 49,
+        "low_delay": 52,
+        "silent": false,
+        "sweep": -2,
+        "repeats": 16,
+        "estimated_hz": 223.585,
+        "midi": 57
+      },
+      {
+        "high_delay": 17,
+        "low_delay": 84,
+        "silent": false,
+        "sweep": 2,
+        "repeats": 16,
+        "estimated_hz": 223.585,
+        "midi": 57
+      },
+      {
+        "high_delay": 49,
+        "low_delay": 52,
+        "silent": false,
+        "sweep": -2,
+        "repeats": 16,
+        "estimated_hz": 223.585,
+        "midi": 57
+      },
+      {
+        "high_delay": 17,
+        "low_delay": 84,
+        "silent": false,
+        "sweep": 2,
+        "repeats": 16,
+        "estimated_hz": 223.585,
+        "midi": 57
+      },
+      {
+        "high_delay": 49,
+        "low_delay": 52,
+        "silent": false,
+        "sweep": -2,
+        "repeats": 16,
+        "estimated_hz": 223.585,
+        "midi": 57
+      },
+      {
+        "high_delay": 17,
+        "low_delay": 84,
+        "silent": false,
+        "sweep": -1,
+        "repeats": 16,
+        "estimated_hz": 223.585,
+        "midi": 57
+      },
+      {
+        "high_delay": 23,
+        "low_delay": 23,
+        "silent": true,
+        "sweep": 0,
+        "repeats": 64,
+        "estimated_hz": 487.194,
+        "midi": 71
+      }
+    ],
+    "stage_ed1d": [
+      {
+        "high_delay": 35,
+        "low_delay": 35,
+        "silent": false,
+        "sweep": 0,
+        "repeats": 5,
+        "estimated_hz": 321.691,
+        "midi": 64
+      },
+      {
+        "high_delay": 35,
+        "low_delay": 35,
+        "silent": true,
+        "sweep": 0,
+        "repeats": 5,
+        "estimated_hz": 321.691,
+        "midi": 64
+      },
+      {
+        "high_delay": 22,
+        "low_delay": 23,
+        "silent": false,
+        "sweep": 0,
+        "repeats": 12,
+        "estimated_hz": 497.866,
+        "midi": 71
+      },
+      {
+        "high_delay": 22,
+        "low_delay": 23,
+        "silent": true,
+        "sweep": 0,
+        "repeats": 12,
+        "estimated_hz": 497.866,
+        "midi": 71
+      },
+      {
+        "high_delay": 35,
+        "low_delay": 35,
+        "silent": false,
+        "sweep": 0,
+        "repeats": 5,
+        "estimated_hz": 321.691,
+        "midi": 64
+      },
+      {
+        "high_delay": 35,
+        "low_delay": 35,
+        "silent": true,
+        "sweep": 0,
+        "repeats": 5,
+        "estimated_hz": 321.691,
+        "midi": 64
+      },
+      {
+        "high_delay": 22,
+        "low_delay": 23,
+        "silent": false,
+        "sweep": 0,
+        "repeats": 60,
+        "estimated_hz": 497.866,
+        "midi": 71
+      },
+      {
+        "high_delay": 22,
+        "low_delay": 23,
+        "silent": false,
+        "sweep": 0,
+        "repeats": 12,
+        "estimated_hz": 497.866,
+        "midi": 71
+      },
+      {
+        "high_delay": 22,
+        "low_delay": 23,
+        "silent": true,
+        "sweep": 0,
+        "repeats": 24,
+        "estimated_hz": 497.866,
+        "midi": 71
+      },
+      {
+        "high_delay": 35,
+        "low_delay": 35,
+        "silent": false,
+        "sweep": 0,
+        "repeats": 5,
+        "estimated_hz": 321.691,
+        "midi": 64
+      },
+      {
+        "high_delay": 35,
+        "low_delay": 35,
+        "silent": true,
+        "sweep": 0,
+        "repeats": 5,
+        "estimated_hz": 321.691,
+        "midi": 64
+      },
+      {
+        "high_delay": 22,
+        "low_delay": 23,
+        "silent": false,
+        "sweep": 0,
+        "repeats": 12,
+        "estimated_hz": 497.866,
+        "midi": 71
+      },
+      {
+        "high_delay": 22,
+        "low_delay": 23,
+        "silent": true,
+        "sweep": 0,
+        "repeats": 12,
+        "estimated_hz": 497.866,
+        "midi": 71
+      },
+      {
+        "high_delay": 35,
+        "low_delay": 35,
+        "silent": false,
+        "sweep": 0,
+        "repeats": 5,
+        "estimated_hz": 321.691,
+        "midi": 64
+      },
+      {
+        "high_delay": 35,
+        "low_delay": 35,
+        "silent": true,
+        "sweep": 0,
+        "repeats": 5,
+        "estimated_hz": 321.691,
+        "midi": 64
+      },
+      {
+        "high_delay": 22,
+        "low_delay": 23,
+        "silent": false,
+        "sweep": 0,
+        "repeats": 60,
+        "estimated_hz": 497.866,
+        "midi": 71
+      },
+      {
+        "high_delay": 22,
+        "low_delay": 23,
+        "silent": false,
+        "sweep": 0,
+        "repeats": 12,
+        "estimated_hz": 497.866,
+        "midi": 71
+      },
+      {
+        "high_delay": 22,
+        "low_delay": 23,
+        "silent": true,
+        "sweep": 0,
+        "repeats": 36,
+        "estimated_hz": 497.866,
+        "midi": 71
+      },
+      {
+        "high_delay": 47,
+        "low_delay": 47,
+        "silent": false,
+        "sweep": 0,
+        "repeats": 12,
+        "estimated_hz": 240.121,
+        "midi": 59
+      },
+      {
+        "high_delay": 35,
+        "low_delay": 35,
+        "silent": false,
+        "sweep": 0,
+        "repeats": 3,
+        "estimated_hz": 321.691,
+        "midi": 64
+      },
+      {
+        "high_delay": 35,
+        "low_delay": 35,
+        "silent": true,
+        "sweep": 0,
+        "repeats": 3,
+        "estimated_hz": 321.691,
+        "midi": 64
+      },
+      {
+        "high_delay": 27,
+        "low_delay": 27,
+        "silent": false,
+        "sweep": 0,
+        "repeats": 3,
+        "estimated_hz": 415.875,
+        "midi": 68
+      },
+      {
+        "high_delay": 27,
+        "low_delay": 27,
+        "silent": true,
+        "sweep": 0,
+        "repeats": 3,
+        "estimated_hz": 415.875,
+        "midi": 68
+      },
+      {
+        "high_delay": 22,
+        "low_delay": 23,
+        "silent": false,
+        "sweep": 0,
+        "repeats": 18,
+        "estimated_hz": 497.866,
+        "midi": 71
+      },
+      {
+        "high_delay": 22,
+        "low_delay": 23,
+        "silent": false,
+        "sweep": 0,
+        "repeats": 3,
+        "estimated_hz": 497.866,
+        "midi": 71
+      },
+      {
+        "high_delay": 22,
+        "low_delay": 23,
+        "silent": true,
+        "sweep": 0,
+        "repeats": 3,
+        "estimated_hz": 497.866,
+        "midi": 71
+      },
+      {
+        "high_delay": 22,
+        "low_delay": 23,
+        "silent": false,
+        "sweep": 0,
+        "repeats": 3,
+        "estimated_hz": 497.866,
+        "midi": 71
+      },
+      {
+        "high_delay": 22,
+        "low_delay": 23,
+        "silent": true,
+        "sweep": 0,
+        "repeats": 3,
+        "estimated_hz": 497.866,
+        "midi": 71
+      },
+      {
+        "high_delay": 22,
+        "low_delay": 23,
+        "silent": false,
+        "sweep": 0,
+        "repeats": 3,
+        "estimated_hz": 497.866,
+        "midi": 71
+      },
+      {
+        "high_delay": 22,
+        "low_delay": 23,
+        "silent": true,
+        "sweep": 0,
+        "repeats": 3,
+        "estimated_hz": 497.866,
+        "midi": 71
+      },
+      {
+        "high_delay": 27,
+        "low_delay": 27,
+        "silent": false,
+        "sweep": 0,
+        "repeats": 15,
+        "estimated_hz": 415.875,
+        "midi": 68
+      },
+      {
+        "high_delay": 27,
+        "low_delay": 27,
+        "silent": false,
+        "sweep": 0,
+        "repeats": 3,
+        "estimated_hz": 415.875,
+        "midi": 68
+      },
+      {
+        "high_delay": 27,
+        "low_delay": 27,
+        "silent": true,
+        "sweep": 0,
+        "repeats": 3,
+        "estimated_hz": 415.875,
+        "midi": 68
+      },
+      {
+        "high_delay": 27,
+        "low_delay": 27,
+        "silent": false,
+        "sweep": 0,
+        "repeats": 3,
+        "estimated_hz": 415.875,
+        "midi": 68
+      },
+      {
+        "high_delay": 27,
+        "low_delay": 27,
+        "silent": true,
+        "sweep": 0,
+        "repeats": 3,
+        "estimated_hz": 415.875,
+        "midi": 68
+      },
+      {
+        "high_delay": 27,
+        "low_delay": 27,
+        "silent": false,
+        "sweep": 0,
+        "repeats": 3,
+        "estimated_hz": 415.875,
+        "midi": 68
+      },
+      {
+        "high_delay": 27,
+        "low_delay": 27,
+        "silent": true,
+        "sweep": 0,
+        "repeats": 3,
+        "estimated_hz": 415.875,
+        "midi": 68
+      },
+      {
+        "high_delay": 35,
+        "low_delay": 35,
+        "silent": false,
+        "sweep": 0,
+        "repeats": 9,
+        "estimated_hz": 321.691,
+        "midi": 64
+      },
+      {
+        "high_delay": 27,
+        "low_delay": 27,
+        "silent": false,
+        "sweep": 0,
+        "repeats": 9,
+        "estimated_hz": 415.875,
+        "midi": 68
+      },
+      {
+        "high_delay": 35,
+        "low_delay": 35,
+        "silent": false,
+        "sweep": 0,
+        "repeats": 9,
+        "estimated_hz": 321.691,
+        "midi": 64
+      },
+      {
+        "high_delay": 47,
+        "low_delay": 47,
+        "silent": false,
+        "sweep": 0,
+        "repeats": 36,
+        "estimated_hz": 240.121,
+        "midi": 59
+      },
+      {
+        "high_delay": 47,
+        "low_delay": 47,
+        "silent": true,
+        "sweep": 0,
+        "repeats": 48,
+        "estimated_hz": 240.121,
+        "midi": 59
+      }
+    ],
+    "phrase_edce": [
+      {
+        "high_delay": 39,
+        "low_delay": 40,
+        "silent": false,
+        "sweep": 0,
+        "repeats": 1,
+        "estimated_hz": 285.342,
+        "midi": 62
+      },
+      {
+        "high_delay": 37,
+        "low_delay": 38,
+        "silent": false,
+        "sweep": 0,
+        "repeats": 1,
+        "estimated_hz": 300.429,
+        "midi": 62
+      },
+      {
+        "high_delay": 35,
+        "low_delay": 36,
+        "silent": false,
+        "sweep": 0,
+        "repeats": 1,
+        "estimated_hz": 317.201,
+        "midi": 63
+      },
+      {
+        "high_delay": 33,
+        "low_delay": 34,
+        "silent": false,
+        "sweep": 0,
+        "repeats": 1,
+        "estimated_hz": 335.957,
+        "midi": 64
+      },
+      {
+        "high_delay": 31,
+        "low_delay": 31,
+        "silent": false,
+        "sweep": 0,
+        "repeats": 1,
+        "estimated_hz": 362.769,
+        "midi": 66
+      },
+      {
+        "high_delay": 30,
+        "low_delay": 30,
+        "silent": false,
+        "sweep": 0,
+        "repeats": 1,
+        "estimated_hz": 374.732,
+        "midi": 66
+      },
+      {
+        "high_delay": 29,
+        "low_delay": 30,
+        "silent": false,
+        "sweep": 0,
+        "repeats": 1,
+        "estimated_hz": 381.015,
+        "midi": 67
+      },
+      {
+        "high_delay": 27,
+        "low_delay": 27,
+        "silent": false,
+        "sweep": 0,
+        "repeats": 1,
+        "estimated_hz": 415.875,
+        "midi": 68
+      },
+      {
+        "high_delay": 26,
+        "low_delay": 26,
+        "silent": false,
+        "sweep": 0,
+        "repeats": 1,
+        "estimated_hz": 431.672,
+        "midi": 69
+      },
+      {
+        "high_delay": 24,
+        "low_delay": 24,
+        "silent": false,
+        "sweep": 0,
+        "repeats": 1,
+        "estimated_hz": 467.165,
+        "midi": 70
+      },
+      {
+        "high_delay": 22,
+        "low_delay": 23,
+        "silent": false,
+        "sweep": 0,
+        "repeats": 1,
+        "estimated_hz": 497.866,
+        "midi": 71
+      },
+      {
+        "high_delay": 21,
+        "low_delay": 22,
+        "silent": false,
+        "sweep": 0,
+        "repeats": 1,
+        "estimated_hz": 520.678,
+        "midi": 72
+      },
+      {
+        "high_delay": 20,
+        "low_delay": 20,
+        "silent": false,
+        "sweep": 0,
+        "repeats": 1,
+        "estimated_hz": 559.105,
+        "midi": 73
+      },
+      {
+        "high_delay": 19,
+        "low_delay": 19,
+        "silent": false,
+        "sweep": 0,
+        "repeats": 1,
+        "estimated_hz": 588.038,
+        "midi": 74
+      },
+      {
+        "high_delay": 19,
+        "low_delay": 19,
+        "silent": false,
+        "sweep": 0,
+        "repeats": 18,
+        "estimated_hz": 588.038,
+        "midi": 74
+      },
+      {
+        "high_delay": 19,
+        "low_delay": 19,
+        "silent": true,
+        "sweep": 0,
+        "repeats": 2,
+        "estimated_hz": 588.038,
+        "midi": 74
+      },
+      {
+        "high_delay": 20,
+        "low_delay": 20,
+        "silent": false,
+        "sweep": 0,
+        "repeats": 17,
+        "estimated_hz": 559.105,
+        "midi": 73
+      },
+      {
+        "high_delay": 20,
+        "low_delay": 20,
+        "silent": true,
+        "sweep": 0,
+        "repeats": 2,
+        "estimated_hz": 559.105,
+        "midi": 73
+      },
+      {
+        "high_delay": 21,
+        "low_delay": 22,
+        "silent": false,
+        "sweep": 0,
+        "repeats": 16,
+        "estimated_hz": 520.678,
+        "midi": 72
+      },
+      {
+        "high_delay": 21,
+        "low_delay": 22,
+        "silent": true,
+        "sweep": 0,
+        "repeats": 2,
+        "estimated_hz": 520.678,
+        "midi": 72
+      },
+      {
+        "high_delay": 22,
+        "low_delay": 23,
+        "silent": false,
+        "sweep": 0,
+        "repeats": 15,
+        "estimated_hz": 497.866,
+        "midi": 71
+      },
+      {
+        "high_delay": 22,
+        "low_delay": 23,
+        "silent": true,
+        "sweep": 0,
+        "repeats": 2,
+        "estimated_hz": 497.866,
+        "midi": 71
+      },
+      {
+        "high_delay": 24,
+        "low_delay": 24,
+        "silent": false,
+        "sweep": 0,
+        "repeats": 32,
+        "estimated_hz": 467.165,
+        "midi": 70
+      },
+      {
+        "high_delay": 26,
+        "low_delay": 26,
+        "silent": false,
+        "sweep": 0,
+        "repeats": 15,
+        "estimated_hz": 431.672,
+        "midi": 69
+      },
+      {
+        "high_delay": 39,
+        "low_delay": 40,
+        "silent": false,
+        "sweep": 0,
+        "repeats": 1,
+        "estimated_hz": 285.342,
+        "midi": 62
+      },
+      {
+        "high_delay": 37,
+        "low_delay": 38,
+        "silent": false,
+        "sweep": 0,
+        "repeats": 1,
+        "estimated_hz": 300.429,
+        "midi": 62
+      },
+      {
+        "high_delay": 35,
+        "low_delay": 36,
+        "silent": false,
+        "sweep": 0,
+        "repeats": 1,
+        "estimated_hz": 317.201,
+        "midi": 63
+      },
+      {
+        "high_delay": 33,
+        "low_delay": 34,
+        "silent": false,
+        "sweep": 0,
+        "repeats": 1,
+        "estimated_hz": 335.957,
+        "midi": 64
+      },
+      {
+        "high_delay": 31,
+        "low_delay": 31,
+        "silent": false,
+        "sweep": 0,
+        "repeats": 1,
+        "estimated_hz": 362.769,
+        "midi": 66
+      },
+      {
+        "high_delay": 30,
+        "low_delay": 30,
+        "silent": false,
+        "sweep": 0,
+        "repeats": 1,
+        "estimated_hz": 374.732,
+        "midi": 66
+      },
+      {
+        "high_delay": 29,
+        "low_delay": 30,
+        "silent": false,
+        "sweep": 0,
+        "repeats": 1,
+        "estimated_hz": 381.015,
+        "midi": 67
+      },
+      {
+        "high_delay": 27,
+        "low_delay": 27,
+        "silent": false,
+        "sweep": 0,
+        "repeats": 1,
+        "estimated_hz": 415.875,
+        "midi": 68
+      },
+      {
+        "high_delay": 26,
+        "low_delay": 26,
+        "silent": false,
+        "sweep": 0,
+        "repeats": 1,
+        "estimated_hz": 431.672,
+        "midi": 69
+      },
+      {
+        "high_delay": 24,
+        "low_delay": 24,
+        "silent": false,
+        "sweep": 0,
+        "repeats": 1,
+        "estimated_hz": 467.165,
+        "midi": 70
+      },
+      {
+        "high_delay": 22,
+        "low_delay": 23,
+        "silent": false,
+        "sweep": 0,
+        "repeats": 1,
+        "estimated_hz": 497.866,
+        "midi": 71
+      },
+      {
+        "high_delay": 21,
+        "low_delay": 22,
+        "silent": false,
+        "sweep": 0,
+        "repeats": 1,
+        "estimated_hz": 520.678,
+        "midi": 72
+      },
+      {
+        "high_delay": 20,
+        "low_delay": 20,
+        "silent": false,
+        "sweep": 0,
+        "repeats": 1,
+        "estimated_hz": 559.105,
+        "midi": 73
+      },
+      {
+        "high_delay": 19,
+        "low_delay": 19,
+        "silent": false,
+        "sweep": 0,
+        "repeats": 1,
+        "estimated_hz": 588.038,
+        "midi": 74
+      },
+      {
+        "high_delay": 19,
+        "low_delay": 19,
+        "silent": false,
+        "sweep": 0,
+        "repeats": 18,
+        "estimated_hz": 588.038,
+        "midi": 74
+      },
+      {
+        "high_delay": 19,
+        "low_delay": 19,
+        "silent": true,
+        "sweep": 0,
+        "repeats": 2,
+        "estimated_hz": 588.038,
+        "midi": 74
+      },
+      {
+        "high_delay": 20,
+        "low_delay": 20,
+        "silent": false,
+        "sweep": 0,
+        "repeats": 17,
+        "estimated_hz": 559.105,
+        "midi": 73
+      },
+      {
+        "high_delay": 20,
+        "low_delay": 20,
+        "silent": true,
+        "sweep": 0,
+        "repeats": 2,
+        "estimated_hz": 559.105,
+        "midi": 73
+      },
+      {
+        "high_delay": 21,
+        "low_delay": 22,
+        "silent": false,
+        "sweep": 0,
+        "repeats": 16,
+        "estimated_hz": 520.678,
+        "midi": 72
+      },
+      {
+        "high_delay": 21,
+        "low_delay": 22,
+        "silent": true,
+        "sweep": 0,
+        "repeats": 2,
+        "estimated_hz": 520.678,
+        "midi": 72
+      },
+      {
+        "high_delay": 22,
+        "low_delay": 23,
+        "silent": false,
+        "sweep": 0,
+        "repeats": 15,
+        "estimated_hz": 497.866,
+        "midi": 71
+      },
+      {
+        "high_delay": 22,
+        "low_delay": 23,
+        "silent": true,
+        "sweep": 0,
+        "repeats": 2,
+        "estimated_hz": 497.866,
+        "midi": 71
+      },
+      {
+        "high_delay": 24,
+        "low_delay": 24,
+        "silent": false,
+        "sweep": 0,
+        "repeats": 32,
+        "estimated_hz": 467.165,
+        "midi": 70
+      },
+      {
+        "high_delay": 26,
+        "low_delay": 26,
+        "silent": false,
+        "sweep": 0,
+        "repeats": 28,
+        "estimated_hz": 431.672,
+        "midi": 69
+      },
+      {
+        "high_delay": 26,
+        "low_delay": 26,
+        "silent": true,
+        "sweep": 0,
+        "repeats": 2,
+        "estimated_hz": 431.672,
+        "midi": 69
+      },
+      {
+        "high_delay": 26,
+        "low_delay": 26,
+        "silent": false,
+        "sweep": 0,
+        "repeats": 8,
+        "estimated_hz": 431.672,
+        "midi": 69
+      },
+      {
+        "high_delay": 27,
+        "low_delay": 28,
+        "silent": false,
+        "sweep": 0,
+        "repeats": 7,
+        "estimated_hz": 408.401,
+        "midi": 68
+      },
+      {
+        "high_delay": 26,
+        "low_delay": 26,
+        "silent": false,
+        "sweep": 0,
+        "repeats": 8,
+        "estimated_hz": 431.672,
+        "midi": 69
+      },
+      {
+        "high_delay": 22,
+        "low_delay": 23,
+        "silent": false,
+        "sweep": 0,
+        "repeats": 9,
+        "estimated_hz": 497.866,
+        "midi": 71
+      },
+      {
+        "high_delay": 26,
+        "low_delay": 26,
+        "silent": false,
+        "sweep": 0,
+        "repeats": 28,
+        "estimated_hz": 431.672,
+        "midi": 69
+      },
+      {
+        "high_delay": 26,
+        "low_delay": 26,
+        "silent": true,
+        "sweep": 0,
+        "repeats": 2,
+        "estimated_hz": 431.672,
+        "midi": 69
+      },
+      {
+        "high_delay": 26,
+        "low_delay": 26,
+        "silent": false,
+        "sweep": 0,
+        "repeats": 8,
+        "estimated_hz": 431.672,
+        "midi": 69
+      },
+      {
+        "high_delay": 27,
+        "low_delay": 28,
+        "silent": false,
+        "sweep": 0,
+        "repeats": 7,
+        "estimated_hz": 408.401,
+        "midi": 68
+      },
+      {
+        "high_delay": 26,
+        "low_delay": 26,
+        "silent": false,
+        "sweep": 0,
+        "repeats": 8,
+        "estimated_hz": 431.672,
+        "midi": 69
+      },
+      {
+        "high_delay": 22,
+        "low_delay": 23,
+        "silent": false,
+        "sweep": 0,
+        "repeats": 9,
+        "estimated_hz": 497.866,
+        "midi": 71
+      },
+      {
+        "high_delay": 26,
+        "low_delay": 26,
+        "silent": false,
+        "sweep": 0,
+        "repeats": 28,
+        "estimated_hz": 431.672,
+        "midi": 69
+      },
+      {
+        "high_delay": 26,
+        "low_delay": 26,
+        "silent": true,
+        "sweep": 0,
+        "repeats": 2,
+        "estimated_hz": 431.672,
+        "midi": 69
+      },
+      {
+        "high_delay": 26,
+        "low_delay": 26,
+        "silent": false,
+        "sweep": 0,
+        "repeats": 6,
+        "estimated_hz": 431.672,
+        "midi": 69
+      },
+      {
+        "high_delay": 26,
+        "low_delay": 26,
+        "silent": true,
+        "sweep": 0,
+        "repeats": 2,
+        "estimated_hz": 431.672,
+        "midi": 69
+      },
+      {
+        "high_delay": 26,
+        "low_delay": 26,
+        "silent": false,
+        "sweep": 0,
+        "repeats": 13,
+        "estimated_hz": 431.672,
+        "midi": 69
+      },
+      {
+        "high_delay": 26,
+        "low_delay": 26,
+        "silent": true,
+        "sweep": 0,
+        "repeats": 2,
+        "estimated_hz": 431.672,
+        "midi": 69
+      },
+      {
+        "high_delay": 26,
+        "low_delay": 26,
+        "silent": false,
+        "sweep": 0,
+        "repeats": 8,
+        "estimated_hz": 431.672,
+        "midi": 69
+      },
+      {
+        "high_delay": 22,
+        "low_delay": 23,
+        "silent": false,
+        "sweep": 0,
+        "repeats": 17,
+        "estimated_hz": 497.866,
+        "midi": 71
+      },
+      {
+        "high_delay": 21,
+        "low_delay": 22,
+        "silent": false,
+        "sweep": 0,
+        "repeats": 18,
+        "estimated_hz": 520.678,
+        "midi": 72
+      },
+      {
+        "high_delay": 20,
+        "low_delay": 20,
+        "silent": false,
+        "sweep": 0,
+        "repeats": 38,
+        "estimated_hz": 559.105,
+        "midi": 73
+      },
+      {
+        "high_delay": 22,
+        "low_delay": 23,
+        "silent": true,
+        "sweep": 0,
+        "repeats": 19,
+        "estimated_hz": 497.866,
+        "midi": 71
+      },
+      {
+        "high_delay": 31,
+        "low_delay": 31,
+        "silent": false,
+        "sweep": 0,
+        "repeats": 13,
+        "estimated_hz": 362.769,
+        "midi": 66
+      },
+      {
+        "high_delay": 29,
+        "low_delay": 30,
+        "silent": false,
+        "sweep": 0,
+        "repeats": 13,
+        "estimated_hz": 381.015,
+        "midi": 67
+      },
+      {
+        "high_delay": 27,
+        "low_delay": 28,
+        "silent": false,
+        "sweep": 0,
+        "repeats": 14,
+        "estimated_hz": 408.401,
+        "midi": 68
+      },
+      {
+        "high_delay": 26,
+        "low_delay": 26,
+        "silent": false,
+        "sweep": 0,
+        "repeats": 13,
+        "estimated_hz": 431.672,
+        "midi": 69
+      },
+      {
+        "high_delay": 26,
+        "low_delay": 26,
+        "silent": true,
+        "sweep": 0,
+        "repeats": 2,
+        "estimated_hz": 431.672,
+        "midi": 69
+      },
+      {
+        "high_delay": 31,
+        "low_delay": 31,
+        "silent": false,
+        "sweep": 0,
+        "repeats": 26,
+        "estimated_hz": 362.769,
+        "midi": 66
+      },
+      {
+        "high_delay": 26,
+        "low_delay": 26,
+        "silent": false,
+        "sweep": 0,
+        "repeats": 13,
+        "estimated_hz": 431.672,
+        "midi": 69
+      },
+      {
+        "high_delay": 26,
+        "low_delay": 26,
+        "silent": true,
+        "sweep": 0,
+        "repeats": 2,
+        "estimated_hz": 431.672,
+        "midi": 69
+      },
+      {
+        "high_delay": 31,
+        "low_delay": 31,
+        "silent": false,
+        "sweep": 0,
+        "repeats": 26,
+        "estimated_hz": 362.769,
+        "midi": 66
+      },
+      {
+        "high_delay": 26,
+        "low_delay": 26,
+        "silent": false,
+        "sweep": 0,
+        "repeats": 13,
+        "estimated_hz": 431.672,
+        "midi": 69
+      },
+      {
+        "high_delay": 26,
+        "low_delay": 26,
+        "silent": true,
+        "sweep": 0,
+        "repeats": 2,
+        "estimated_hz": 431.672,
+        "midi": 69
+      },
+      {
+        "high_delay": 31,
+        "low_delay": 31,
+        "silent": false,
+        "sweep": 0,
+        "repeats": 65,
+        "estimated_hz": 362.769,
+        "midi": 66
+      },
+      {
+        "high_delay": 22,
+        "low_delay": 23,
+        "silent": true,
+        "sweep": 0,
+        "repeats": 19,
+        "estimated_hz": 497.866,
+        "midi": 71
+      },
+      {
+        "high_delay": 39,
+        "low_delay": 40,
+        "silent": false,
+        "sweep": 0,
+        "repeats": 8,
+        "estimated_hz": 285.342,
+        "midi": 62
+      },
+      {
+        "high_delay": 39,
+        "low_delay": 40,
+        "silent": true,
+        "sweep": 0,
+        "repeats": 2,
+        "estimated_hz": 285.342,
+        "midi": 62
+      },
+      {
+        "high_delay": 35,
+        "low_delay": 36,
+        "silent": false,
+        "sweep": 0,
+        "repeats": 9,
+        "estimated_hz": 317.201,
+        "midi": 63
+      },
+      {
+        "high_delay": 35,
+        "low_delay": 36,
+        "silent": true,
+        "sweep": 0,
+        "repeats": 2,
+        "estimated_hz": 317.201,
+        "midi": 63
+      },
+      {
+        "high_delay": 33,
+        "low_delay": 34,
+        "silent": false,
+        "sweep": 0,
+        "repeats": 10,
+        "estimated_hz": 335.957,
+        "midi": 64
+      },
+      {
+        "high_delay": 33,
+        "low_delay": 34,
+        "silent": true,
+        "sweep": 0,
+        "repeats": 2,
+        "estimated_hz": 335.957,
+        "midi": 64
+      },
+      {
+        "high_delay": 31,
+        "low_delay": 31,
+        "silent": false,
+        "sweep": 0,
+        "repeats": 11,
+        "estimated_hz": 362.769,
+        "midi": 66
+      },
+      {
+        "high_delay": 31,
+        "low_delay": 31,
+        "silent": true,
+        "sweep": 0,
+        "repeats": 2,
+        "estimated_hz": 362.769,
+        "midi": 66
+      },
+      {
+        "high_delay": 39,
+        "low_delay": 40,
+        "silent": false,
+        "sweep": 0,
+        "repeats": 8,
+        "estimated_hz": 285.342,
+        "midi": 62
+      },
+      {
+        "high_delay": 39,
+        "low_delay": 40,
+        "silent": true,
+        "sweep": 0,
+        "repeats": 2,
+        "estimated_hz": 285.342,
+        "midi": 62
+      },
+      {
+        "high_delay": 35,
+        "low_delay": 36,
+        "silent": false,
+        "sweep": 0,
+        "repeats": 9,
+        "estimated_hz": 317.201,
+        "midi": 63
+      },
+      {
+        "high_delay": 35,
+        "low_delay": 36,
+        "silent": true,
+        "sweep": 0,
+        "repeats": 2,
+        "estimated_hz": 317.201,
+        "midi": 63
+      },
+      {
+        "high_delay": 33,
+        "low_delay": 34,
+        "silent": false,
+        "sweep": 0,
+        "repeats": 10,
+        "estimated_hz": 335.957,
+        "midi": 64
+      },
+      {
+        "high_delay": 33,
+        "low_delay": 34,
+        "silent": true,
+        "sweep": 0,
+        "repeats": 2,
+        "estimated_hz": 335.957,
+        "midi": 64
+      },
+      {
+        "high_delay": 31,
+        "low_delay": 31,
+        "silent": false,
+        "sweep": 0,
+        "repeats": 13,
+        "estimated_hz": 362.769,
+        "midi": 66
+      },
+      {
+        "high_delay": 39,
+        "low_delay": 40,
+        "silent": false,
+        "sweep": 0,
+        "repeats": 10,
+        "estimated_hz": 285.342,
+        "midi": 62
+      },
+      {
+        "high_delay": 35,
+        "low_delay": 36,
+        "silent": false,
+        "sweep": 0,
+        "repeats": 9,
+        "estimated_hz": 317.201,
+        "midi": 63
+      },
+      {
+        "high_delay": 35,
+        "low_delay": 36,
+        "silent": true,
+        "sweep": 0,
+        "repeats": 2,
+        "estimated_hz": 317.201,
+        "midi": 63
+      },
+      {
+        "high_delay": 39,
+        "low_delay": 40,
+        "silent": false,
+        "sweep": 0,
+        "repeats": 50,
+        "estimated_hz": 285.342,
+        "midi": 62
+      },
+      {
+        "high_delay": 31,
+        "low_delay": 31,
+        "silent": true,
+        "sweep": 0,
+        "repeats": 21,
+        "estimated_hz": 362.769,
+        "midi": 66
+      }
+    ]
+  }
+}

@@ -1,0 +1,9 @@
+.godot/
+.tools/
+build/
+analysis/generated/
+*.tmp
+
+# Original game tape: third-party reference input, kept on disk only
+*.TAP
+*.tap
